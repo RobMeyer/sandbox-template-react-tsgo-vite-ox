@@ -1,4 +1,4 @@
-# sandbox-template
+# sandbox-template-react-tsgo-vite-ox
 
 React 19 · TypeScript (tsgo) · Vite + Rolldown · oxlint · oxfmt
 
