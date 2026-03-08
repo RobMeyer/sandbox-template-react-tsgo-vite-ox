@@ -1,0 +1,6 @@
+{
+  "title": "React + TypeScript (tsgo) + Vite Rolldown",
+  "description": "React 19, TypeScript via typescript-go-preview (tsgo), Vite with Rolldown bundler, oxlint, @oxc/formatter",
+  "tags": ["react", "typescript", "vite", "rolldown", "oxlint"],
+  "environment": "node"
+}

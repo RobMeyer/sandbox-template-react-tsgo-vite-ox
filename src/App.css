@@ -1,0 +1,106 @@
+/* ── Layout ──────────────────────────────────────────────────────────────── */
+body {
+  font-family: system-ui, sans-serif;
+  background: #0f0f11;
+  color: #e8e8f0;
+  margin: 0;
+}
+
+main {
+  max-width: 820px;
+  margin: 0 auto;
+  padding: 2rem 1.5rem 4rem;
+}
+
+/* ── Header ──────────────────────────────────────────────────────────────── */
+.stack-badge {
+  display: inline-flex;
+  flex-wrap: wrap;
+  gap: 0.4rem;
+  margin-top: 0.5rem;
+}
+
+.stack-badge span {
+  font-size: 0.75rem;
+  padding: 0.2rem 0.55rem;
+  border-radius: 999px;
+  background: #1e1e2e;
+  border: 1px solid #313145;
+  color: #a8a8c8;
+}
+
+/* ── Reference sections ──────────────────────────────────────────────────── */
+.ref-section {
+  margin-top: 2.5rem;
+  border-top: 1px solid #222236;
+  padding-top: 1.5rem;
+}
+
+.ref-section h2 {
+  font-size: 1rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: #7878c8;
+  margin: 0 0 0.75rem;
+}
+
+.ref-section p {
+  margin: 0 0 0.75rem;
+  color: #b0b0c8;
+  font-size: 0.9rem;
+  line-height: 1.6;
+}
+
+/* ── Code blocks ─────────────────────────────────────────────────────────── */
+.code-block {
+  background: #13131f;
+  border: 1px solid #222236;
+  border-radius: 8px;
+  padding: 1rem 1.25rem;
+  overflow-x: auto;
+  font-size: 0.82rem;
+  line-height: 1.65;
+  margin: 0 0 0.75rem;
+  color: #c8c8e8;
+}
+
+.code-block code {
+  font-family: 'Fira Code', 'Cascadia Code', ui-monospace, monospace;
+  white-space: pre;
+}
+
+code {
+  background: #1a1a2e;
+  border-radius: 4px;
+  padding: 0.1em 0.35em;
+  font-size: 0.85em;
+  color: #a8d8ff;
+}
+
+/* ── Worker demo ─────────────────────────────────────────────────────────── */
+.worker-demo {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  margin-top: 0.75rem;
+}
+
+.worker-demo button {
+  padding: 0.4rem 1rem;
+  border-radius: 6px;
+  border: 1px solid #444466;
+  background: #1e1e32;
+  color: #c8c8f0;
+  cursor: pointer;
+  font-size: 0.85rem;
+}
+
+.worker-demo button:hover {
+  background: #2a2a48;
+}
+
+.worker-reply {
+  font-size: 0.85rem;
+  color: #88e8a8;
+}
